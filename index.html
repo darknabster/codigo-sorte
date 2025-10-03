@@ -3,61 +3,162 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Código Sorte</title>
+  <title>Códigos Exclusivos</title>
   <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+        /* Base Button Styling (Mimics the original look) */
+        .bevel-button {
+            /* Text Styling */
+            color: #fff;
+            font-family: Arial, sans-serif;
+            font-size: 22px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            text-align: center;
+            
+            /* Shape and Size */
+            padding: 12px 30px;
+            border-radius: 30px; /* Highly rounded corners */
+            cursor: pointer;
+            
+            /* Core Orange Color */
+            background-color: #f7931e;
+            
+            /* 1. Outer Shadow/Glow (The orange halo effect) */
+            box-shadow: 
+                0 0 10px rgba(255, 165, 0, 0.7), /* Bright orange/yellow glow */
+                0 0 20px rgba(255, 165, 0, 0.5),
+                0 4px 0px rgba(139, 69, 19, 0.7); /* Darker bottom shadow for lift */
+
+            /* 2. Gradient/Bevel Effect (Glossy top light) */
+            background-image: 
+                linear-gradient(to bottom, #ffc953 0%, #f7931e 100%);
+
+            /* 3. Inner White Border/Bevel Highlight */
+            border: 3px solid #ffde84; 
+            
+            transition: all 0.05s ease-out; /* Fast transition for press effect */
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        /* Clicked State (Active State) */
+        .bevel-button:active {
+            /* Pressed down effect: removes lift and uses a different shadow */
+            box-shadow: 
+                0 0 5px rgba(255, 165, 0, 0.7), /* Keep a faint glow */
+                inset 0 2px 4px rgba(0, 0, 0, 0.3); /* Strong inner shadow for depth */
+            
+            /* Darker gradient to simulate being pressed into the surface */
+            background-image: 
+                linear-gradient(to bottom, #e89100 0%, #f7931e 100%);
+
+            /* Shift text down slightly to complete the press illusion */
+            transform: translateY(2px);
+
+            /* Thinner, darker border when pressed */
+            border: 3px solid #f7931e;
+        }
+        </style>
 </head>
-<body class="bg-gray-100 flex items-center justify-center min-h-screen font-sans">
-  <div class="bg-white w-[380px] rounded-xl shadow-lg p-4">
+<body class="flex items-center justify-center min-h-screen bg-gray-200 font-sans">
+  
+  <div class="w-[320px] rounded-xl shadow-lg bg-[linear-gradient(140deg,rgba(245,138,57,1)_0%,rgba(245,143,60,1)_25%,rgba(249,189,89,1)_50%,rgba(255,239,188,1)_100%)] p-4">
     
     <!-- Header -->
     <div class="text-center mb-4">
-      <h2 class="text-lg font-bold text-blue-600">✨ Seus códigos exclusivos já estão disponíveis! ✨</h2>
+      <h2 class="text-[#FFFFFF] font-bold text-[24px] tracking-wide">
+        CÓDIGOS EXCLUSIVOS
+      </h2>
+      <p class="text-white text-[12px] leading-tight font-medium">
+        Reivindique seus prêmios diários e não<br>
+        perca recompensas especiais!
+      </p>
     </div>
 
     <!-- Ontem -->
-    <div class="bg-gradient-to-b from-orange-50 to-white border border-orange-200 rounded-xl py-4 px-20 mb-4">
-      <div class="flex items-center justify-center gap-2 mb-2">
-        <span class="text-orange-600 font-semibold flex items-center gap-1">
-          <img src="https://img.icons8.com/ios-filled/20/FD7E14/calendar--v1.png" class="w-4 h-4"/> Ontem
+    <div class="mb-4 bg-[#fafbe1] rounded-lg border border-gray-200 shadow">
+      <div class="flex justify-between items-center bg-[#c33700] text-white rounded-t-lg px-3 py-1">
+        <span class="text-[13px] font-bold">ONTEM</span>
+        <span class="flex items-center gap-1 text-[11px] font-medium">
+          <span class="w-[8px] h-[8px] rounded-full bg-green-500"></span>
+          Ativo
         </span>
       </div>
-      <div class="text-3xl text-center font-bold text-white bg-orange-400 rounded-lg py-2 px-6 border-2 border-white-500 shadow-0_0_15px_rgba(255,165,0,0.7) shadow-inner">
-        79Q19
-      </div>
-      <div class="mt-2 flex justify-center items-center gap-1">
-        <span class="w-3 h-3 rounded-full bg-green-500"></span>
-        <span class="text-green-600 text-sm font-medium">Ativo</span>
+      <div class="flex justify-center items-center py-8">
+        <!-- <div class="bg-[#FF8C1A] text-white text-[22px] font-extrabold rounded-lg px-8 py-2 border-2 border-[#FF6600] shadow-[0_0_12px_rgba(255,102,0,0.6)]">
+          79Q19
+        </div> -->
+        <button class="
+                /* Text */
+                font-sans font-bold text-white text-[28px] leading-snug
+                
+                /* Padding & Shape */
+                px-5 py-[10px] rounded-xl cursor-pointer transition-all duration-200
+
+                /* Base Colors & Border */
+                bg-[#e89100] border border-[#c17a00]
+
+                /* Gradient (background-image) for the gloss effect */
+                bg-gradient-to-b from-[#ffb42c] via-[#e89100] to-[#c77a00]
+                
+                /* Box Shadow for the 3D/raised effect */
+                shadow-[0_4px_6px_rgba(0,0,0,0.2),inset_0_1px_0_rgba(255,255,255,0.4)]
+            ">
+            79Q19
+        </button>
       </div>
     </div>
 
     <!-- Hoje -->
-    <div class="bg-gradient-to-b from-green-50 to-white border border-green-200 rounded-xl py-4 px-20 relative">
-      <span class="absolute -top-2 right-2 bg-green-500 text-white text-xs px-2 py-0.5 rounded-full font-medium">Destaque</span>
-      <div class="flex items-center justify-center gap-2 mb-2">
-        <span class="text-green-600 font-semibold flex items-center gap-1">
-          <img src="https://img.icons8.com/ios-filled/20/4CAF50/calendar--v1.png" class="w-4 h-4"/> Hoje
+    <div class="mb-4 bg-[#fafbe1] rounded-lg border border-gray-200 shadow">
+      <div class="flex justify-between items-center bg-[#267100] text-white rounded-t-lg px-3 py-1">
+        <span class="text-[13px] font-bold">HOJE</span>
+        <span class="flex items-center gap-1 text-[11px] font-medium">
+          <span class="w-[8px] h-[8px] rounded-full text-green-500 bg-green-400"></span>
+          Destaque
         </span>
       </div>
-      <div class="text-3xl text-center font-bold text-white bg-green-500 rounded-lg py-2 px-6 border-2 border-white-600 shadow-0_0_15px_rgba(0,200,0,0.7)] shadow-inner">
-        79Q20
-      </div>
-      <div class="mt-2 flex justify-center items-center gap-1">
-        <span class="w-3 h-3 rounded-full bg-green-500"></span>
-        <span class="text-green-600 text-sm font-medium">Ativo</span>
+      <div class="flex justify-center items-center py-8">
+        <button class="
+            /* Text */
+            font-sans font-bold text-white text-[28px] leading-snug
+            
+            /* Padding & Shape */
+            px-5 py-[10px] rounded-xl cursor-pointer transition-all duration-200
+
+            /* Base Colors & Border */
+            bg-[#6fb535] border border-[#4a7522]
+
+            /* Gradient (background-image) for the gloss effect */
+            bg-gradient-to-b from-[#95c862] via-[#6fb535] to-[#5d9a2a]
+            
+            /* Box Shadow for the 3D/raised effect */
+            shadow-[0_4px_6px_rgba(0,0,0,0.2),inset_0_1px_0_rgba(255,255,255,0.4)]
+        ">
+            79Q20
+        </button>
       </div>
     </div>
 
     <!-- Info text -->
-    <div class="mt-6 text-center text-sm">
-      <p class="text-red-600 font-semibold">📢 Milhões de jogadores já resgataram suas recompensas! 🎁</p>
-      <p class="mt-2 text-gray-700">💬 Seus amigos também já usaram os códigos — <span class="text-blue-600 font-semibold">não fique de fora!</span> 🚀</p>
+    <div class="text-center text-[12px] mb-4 leading-snug">
+      <p class="text-[#7A2E00] font-bold mb-2">
+        Milhões de jogadores já resgataram<br> suas recompensas!
+      </p>
+      <p class="text-[#4B2C00] font-medium">
+        Seus amigos também já usaram os<br>
+        códigos – <span class="text-[#FF6600] font-bold">não fique de fora!</span>
+      </p>
     </div>
 
-    <!-- Join Button -->
-    <div class="mt-6">
-      <button class="w-full bg-gradient-to-r from-pink-500 to-orange-400 text-white font-semibold rounded-xl py-3 shadow-md">
-        🚀 Junte-se e ganhe mais benefícios ✨
-      </button>
+    <!-- Button -->
+    <div class="flex justify-center mb-4">
+        <a href="/" class="bevel-button">
+            RESGATAR AGORA
+        </a>
     </div>
 
   </div>
